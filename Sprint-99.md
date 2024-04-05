@@ -8,4 +8,4 @@ AIR prep + Bug Fixes
 
 Issues ():
 
-[#2875](https://github.com/amnestywebsite/amnesty-wp-theme/issues/2875)
+* #2875
