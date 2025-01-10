@@ -1,4 +1,4 @@
-**Committed to **
+**Committed to**
 
 * [Epic - PHP 8.3 support](https://github.com/amnestywebsite/humanity-theme/issues/493)
 * [Update PHP version from 8.2 to 8.3](https://github.com/amnestywebsite/humanity-theme/issues/520)
@@ -17,6 +17,6 @@
 * [AIR - Remove hide from blocks feature, since we are going to show all countries going forward](https://github.com/amnestywebsite/amnesty-wp-theme/issues/2875)
 * [Epic - Improve translation workflow for hardcoded translations](https://github.com/amnestywebsite/amnesty-wp-theme/issues/2227)
 
-Removed
+**Removed**
 
-Stop Start Continue 
+**Stop Start Continue**
